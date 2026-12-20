@@ -75,8 +75,3 @@ Upon first launch, LazyScroll requires three permissions to operate:
 1. **Overlay Permission (`SYSTEM_ALERT_WINDOW`)**: Allows drawing the floating control button over other apps.
 2. **Camera Permission**: Allows the front camera to track eye blinks via ML Kit.
 3. **Accessibility Service**: Enable `LazyScroll Service` in Android Settings -> Accessibility.
-
----
-
-## 📄 License
-This project is open-source and available under the [MIT License](LICENSE).
